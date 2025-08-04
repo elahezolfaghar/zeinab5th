@@ -1,0 +1,565 @@
+/* ریسپانسیو سازی کامل */
+body { 
+    background-color: #fff;
+    color: #d9005f;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-image: url('IMG_5889.JPG');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    backdrop-filter: blur(9px);
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.title-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 30px 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+    box-sizing: border-box;
+}
+
+.title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #fff;
+    margin: 0;
+}
+
+.subtitle {
+    display: block;
+    margin-top: 10px;
+    font-size: 1.5rem;
+    color: #ffebee;
+    font-family: 'Estedad', sans-serif;
+    font-weight: 300;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+.btn, .close-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 1rem;
+    background-color: #ff6699;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover, .close-btn:hover {
+    background-color: #ff3366;
+    color: white;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(246, 241, 241, 0.95);
+    background-image: url(photo_2025-06-08_02-58-45.jpg);
+    backdrop-filter: blur(9px);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: black;
+    z-index: 2;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.modal h2 {
+    margin-bottom: 20px;
+    color: rgb(217, 14, 24);
+}
+
+.modal h3 {
+    color: #bb1818;
+}
+
+.modal h4 {
+    color: #a21515;
+}
+
+.slider {
+    position: relative;
+    max-width: 600px;
+    width: 90%;
+    margin: 50px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.slides {
+        display: flex;
+        min-width: 100%;
+        height: 350px;
+        transition: transform 0.5s ease-in-out;
+        flex-wrap: nowrap;
+      
+}
+
+.slides img {
+    flex-shrink: 0;
+    width: 600px;
+    max-width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+     width: 100%;
+  height: auto;
+}
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+    user-select: none;
+    background-color: rgba(0, 0, 0, 0.3);
+    transform: translateY(-50%);
+    z-index: 3;
+}
+
+.next {
+    right: 10px;
+    border-radius: 3px 0 0 3px;
+}
+
+.prev {
+    left: 10px;
+    border-radius: 0 3px 3px 0;
+}
+
+.prev:hover, .next:hover {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 1s;
+}
+
+@keyframes fade {
+    from { opacity: .4 }
+    to { opacity: 1 }
+}
+
+p {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    padding: 0 10px;
+}
+
+@media screen and (max-width: 768px) {
+    .title {
+        font-size: 1.8rem;
+    }
+
+    .subtitle {
+        font-size: 1.2rem;
+    }
+
+    .slides img {
+        height: 250px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .title {
+        font-size: 1.5rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .btn, .close-btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .slides img {
+        height: 200px;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+    
+}
+/* ریسپانسیو کردن برای نمایشگرهای کوچک مثل موبایل */
+@media (max-width: 768px) {
+    .slider {
+      height: auto;
+    }
+  
+    .slider img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+  
+    .title-container {
+      top: 10%;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 10px;
+      font-size: 18px;
+      max-width: 90%;
+    }
+  
+    .title-container h1 {
+      font-size: 24px;
+    }
+  
+    .title-container p {
+      font-size: 16px;
+    }
+  
+    .button {
+      font-size: 14px;
+      padding: 10px 16px;
+    }/* ریسپانسیو سازی کامل */
+body {
+    background-color: #fff;
+    color: #d9005f;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-image: url('IMG_5889.JPG');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    backdrop-filter: blur(9px);
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.title-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 30px 40px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.2); /* Fallback برای مرورگرهایی که از backdrop-filter پشتیبانی نمی‌کنند */
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+    box-sizing: border-box;
+}
+
+.title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #fff;
+    margin: 0;
+}
+
+.subtitle {
+    display: block;
+    margin-top: 10px;
+    font-size: 1.5rem;
+    color: #ffebee;
+    font-family: 'Estedad', sans-serif;
+    font-weight: 300;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+.btn, .close-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 1rem;
+    background-color: #ff6699;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover, .close-btn:hover {
+    background-color: #ff3366;
+    color: white;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(246, 241, 241, 0.95);
+    background-image: url('photo_2025-06-08_02-58-45.jpg');
+    backdrop-filter: blur(9px);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: black;
+    z-index: 2;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.modal h2 {
+    margin-bottom: 20px;
+    color: rgb(217, 14, 24);
+}
+
+.modal h3 {
+    color: #bb1818;
+}
+
+.modal h4 {
+    color: #a21515;
+}
+
+.slider {
+    position: relative;
+    max-width: 600px;
+    width: 90%;
+    margin: 50px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    min-width: 100%;
+    height: 350px;
+    transition: transform 0.5s ease-in-out;
+    flex-wrap: nowrap;
+}
+
+.slides img {
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+    user-select: none;
+    background-color: rgba(0, 0, 0, 0.3);
+    transform: translateY(-50%);
+    z-index: 3;
+}
+
+.next {
+    right: 10px;
+    border-radius: 3px 0 0 3px;
+}
+
+.prev {
+    left: 10px;
+    border-radius: 0 3px 3px 0;
+}
+
+.prev:hover, .next:hover {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 1s;
+}
+
+@keyframes fade {
+    from { opacity: 0.4 }
+    to { opacity: 1 }
+}
+
+p {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    padding: 0 10px;
+}
+
+/* Media Queries برای ریسپانسیو کردن */
+@media screen and (max-width: 768px) {
+    .title {
+        font-size: 1.8rem;
+    }
+
+    .subtitle {
+        font-size: 1.2rem;
+    }
+
+    .title-container {
+        top: 10%;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 10px;
+        max-width: 90%;
+    }
+
+    .slides {
+        height: auto;
+    }
+
+    .slides img {
+        height: 250px;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .modal {
+        padding: 15px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .title {
+        font-size: 1.5rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .btn, .close-btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .slides img {
+        height: 200px;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 768px) and (orientation: landscape) {
+    .title-container {
+        top: 20%;
+    }
+
+    .slides img {
+        height: 200px;
+    }
+}
+  
+    .section {
+      padding: 30px 15px;
+    }
+  
+    .section h2 {
+      font-size: 22px;
+    }
+  
+    .section p {
+      font-size: 14px;
+    }
+  
+    .button-container {
+      flex-direction: column;
+      gap: 12px;
+    }
+  
+    .footer {
+      padding: 20px 10px;
+      font-size: 13px;
+      text-align: center;
+    }
+  
+    body {
+      overflow-x: hidden;
+    }
+  }
+  

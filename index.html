@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.fontcdn.ir/Font/Persian/Estedad/Estedad.css" rel="stylesheet" type="text/css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeinab & Mohammad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- موزیک -->
+    <audio id="myAudio" loop>
+        <source src="Amir Tataloo Ba to 320 [ApMusic.ir].mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- صفحه‌ی اصلی -->
+    <div class="title-container">
+        <div class="overlay">
+            <div class="title">
+                The First Dance of Forever
+                <span class="subtitle">...آغازِ با هم تا همیشه</span>
+                <SPAN>07/03/04</SPAN>
+            </div>
+            <br>
+            <div class="btn" onclick="openModal()">بیشتر ببین</div>
+        </div>
+    </div>
+
+    <!-- مودال -->
+    <div class="modal" id="modal">
+        
+        <div class="container">
+            <h2>Our Timeless Day</h2>
+            <h3>These frames remember what hearts dared to promise.</h3>
+            <H4>09.05&11.05</H4>
+            <p>محمد جان و زینب عزیزم تولدتون مبارک 
+                امیدوارم امسال پر باشه از عشق‌های بی‌دلیل، خوابای بدون زنگ، و سفرهایی که تهش کلی عکس خفن دارین 📸💛
+و مهم‌تر از همه، کلی لحظه‌ی «نگاه کن! این دقیقاً همون چیزیه که آرزو کرده بودیم» ✨
+
+با آرزوی خوشبختی بی‌پایان برای جفت‌تون
+            </p>
+            
+
+            <!-- اسلایدر -->
+            <div class="slider">
+                <div class="slides" id="slides">
+                    <img src="photo_2025-06-06_04-28-13.jpg" alt="عکس ۱">
+                    <img src="photo_2025-06-06_04-39-43.jpg" alt="عکس ۲">
+                    <img src="photo_2025-06-06_04-39-46.jpg" alt="عکس ۳">
+                    <img src="photo_2025-06-06_04-39-51.jpg" alt="عکس ۴">
+                    <img src="photo_2025-06-06_04-39-53.jpg" alt="عکس ۵">
+                    <img src="photo_2025-06-06_04-39-55.jpg" alt="عکس ۶">
+                    <img src="photo_2025-06-06_04-39-58.jpg" alt="عکس ۷">
+                    <img src="photo_2025-06-08_02-14-14.jpg">
+                    <img src="photo_5803291606730787070_w.jpg">
+                    <img src="photo_5913460790638266236_y.jpg">
+                    <img src="photo_5913460790638266272_y.jpg">
+                    <img src="photo_5913460790638266215_y.jpg">
+                    <img src="photo_5913460790638266218_y.jpg">
+                    <img src="photo_5913460790638266224_y.jpg">
+                    <img src="photo_5913460790638266229_y.jpg">
+                </div>
+    
+                <!-- دکمه‌های تغییر -->
+                <a class="prev" onclick="moveSlide(-1)">❮</a>
+                <a class="next" onclick="moveSlide(1)">❯</a>
+            </div>
+            
+    
+            <!-- دکمه بستن -->
+            <button class="close-btn" onclick="closeModal()">برگشت</button>
+        </div>
+    
+        </div>
+       
+    <!-- اسکریپت -->
+    <script src="script.js"></script>
+</body>
+
+</html>
